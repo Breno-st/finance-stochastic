@@ -170,3 +170,4 @@ nenv/
 .vscode/
 *.pkl
 src/Plan.py
+papers/
