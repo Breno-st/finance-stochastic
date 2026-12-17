@@ -5,6 +5,13 @@ stochastic and numerical methods. The main deliverable is the notebook
 `src/Project LACTU 2170 .ipynb`, *Pricing of GMAB and GMDB* (guaranteed minimum accumulation and
 death benefits).
 
+## Why I did it
+
+I wanted to understand the intricacies of the mathematics, not only call a pricing formula. For
+example, how American and European option prices differ, and what that difference means when you
+implement each in detail. That is why the same problems are approached with binomial trees, Monte
+Carlo simulation and a finite-difference PDE scheme, each written from scratch.
+
 ## What is in here
 
 | Path | Content |
