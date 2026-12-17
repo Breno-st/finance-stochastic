@@ -162,3 +162,11 @@ cython_debug/
 sto copy.ipynb
 *.pdf
 excel/
+
+# local-only
+.DS_Store
+__MACOSX/
+nenv/
+.vscode/
+*.pkl
+src/Plan.py
